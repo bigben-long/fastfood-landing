@@ -1,0 +1,264 @@
+<!doctype html>
+<!-- EDITABLE: Замените [BRAND NAME], логотип, блюда, фото, отзывы и контакты.
+     Цвета и шрифты — css/styles.css. Модель и поведение — js/main.js. -->
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDITABLE: Название и описание страницы -->
+  <title>[BRAND NAME] — Бургеры на гриле</title>
+  <meta name="description" content="Бургеры на гриле, хрустящая картошка и фирменные соусы. Выберите свой бургер и соберите заказ.">
+  <link rel="icon" href="assets/images/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&amp;family=Caveat:wght@600&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Poppins:wght@400;500;600&amp;family=Russo+One&amp;display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <symbol id="i-burger" viewBox="0 0 24 24"><path d="M3 10a9 7 0 0 1 18 0H3ZM3 17h18q0 4-4 4H7q-4 0-4-4ZM2 13.4q2-1.6 4 0t4 0 4 0 4 0 4 0M8 7h.15M12 5.8h.15M16 7h.15"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="i-person" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4.25"/><path d="M4 21a8 7 0 0 1 16 0"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M1 3h3l3.3 13h11.8L22 7H5.3"/><circle cx="9" cy="20.5" r="1"/><circle cx="18" cy="20.5" r="1"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3L4 7ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M22 12H3m7-7-7 7 7 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1C13 8 3 9 4 16q.5 5 6.7 7c-4-4 1-7 1-10 4 3 5 7 2 10 5-1 8-5 7-10q-.6-3-3-5-.3 3-2 4Q17 5 12 1"/></symbol>
+  <symbol id="i-rotate" viewBox="0 0 24 24"><path d="M3 10a10 5 0 1 1 4 7.6M3 6v5l5-1"/><path d="m10 7 2-1 2 1m-2-1V3"/></symbol>
+  <symbol id="i-location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6 3H4Q2 3 3 8q3 10 13 13 5 1 5-1v-4l-5-2-2 2q-4-2-6-6l2-2-2-5Z"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M2 10 22 3l-5 18-6-5-4 2v-5l10-6-8 7"/></symbol>
+  <symbol id="i-vk" viewBox="0 0 24 24"><path d="M2 6q.4 12 11 12v-5q3 1 6 5h3l-5-6 4-6h-3q-2 4-5 5V6h-3v9Q6 13 5 6Z" fill="currentColor" stroke-width=".6"/></symbol>
+</svg>
+<main>
+  <section class="hero" id="home" aria-labelledby="headline">
+    <header class="wrap">
+      <!-- EDITABLE: Логотип и название -->
+<a class="brand" href="#home"><span class="seal"><svg class="icon" aria-hidden="true"><use href="#i-burger"/></svg></span>[BRAND NAME]</a>
+      <nav aria-label="Основная навигация"><!-- EDITABLE: Навигация -->
+<a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#contact">Контакты</a></nav>
+      <!-- EDITABLE: Кнопки шапки -->
+      <div class="tools">
+        <button class="plain" id="search" aria-label="Поиск по меню"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <button class="plain" id="account" aria-label="Профиль"><svg class="icon" aria-hidden="true"><use href="#i-person"/></svg></button>
+        <button class="plain" id="cart" aria-label="Корзина"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg><span id="counter" aria-live="polite">0</span></button>
+        <button class="plain" id="open-nav" aria-label="Открыть навигацию"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </header>
+    <div class="stage wrap">
+      <div class="intro">
+        <!-- EDITABLE: Первый экран -->
+        <div class="kicker"><svg class="icon" aria-hidden="true"><use href="#i-flame"/></svg> Прямо с гриля</div>
+        <h1 id="headline">Сочные<br><span>бургеры</span></h1>
+        <!-- EDITABLE: Описание первого блюда -->
+        <p id="description" aria-live="polite">Две говяжьи котлеты на гриле, расплавленный чеддер, свежие овощи и наш фирменный соус.</p>
+        <!-- EDITABLE: Основные действия -->
+        <div class="actions">
+          <button class="btn" id="order"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> Заказать</button>
+          <a class="text-btn" href="#menu">Меню <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+        </div>
+      </div>
+      <div class="visual">
+        <div class="orbit">
+          <div class="crumbs" aria-hidden="true"></div>
+          <div class="product">
+            <!-- EDITABLE: Главное изображение и текст-заглушка 3D -->
+            <img id="dish" src="assets/images/dish-1.svg" alt="Дабл Чиз" fetchpriority="high">
+            <model-viewer id="model" alt="Бургер на гриле, объёмная модель" camera-controls auto-rotate rotation-per-second="16deg" shadow-intensity=".55" shadow-softness="1" environment-image="neutral" exposure=".86" camera-orbit="12deg 81deg auto" interaction-prompt="none" touch-action="pan-y" disable-pan reveal="manual"></model-viewer>
+          </div>
+        </div>
+        <!-- EDITABLE: Переключатель режима просмотра -->
+        <button id="mode" aria-pressed="false"><span class="degree">360°</span><span id="mode-text">Смотреть в 3D</span></button>
+        <span id="loading" role="status" hidden>3D loading</span>
+      </div>
+      <!-- EDITABLE: Миниатюры и описания блюд -->
+      <div class="picker" role="group" aria-label="Выберите бургер">
+        <button data-index="0" data-description="Две говяжьи котлеты на гриле, расплавленный чеддер, свежие овощи и наш фирменный соус." aria-pressed="true" title="Дабл Чиз"><img src="assets/images/dish-1.svg" alt="Дабл Чиз"></button>
+        <button data-index="1" data-description="Хрустящий бекон, говядина на гриле, чеддер и густой соус барбекю в чёрной булочке." aria-pressed="false" title="Блэк Барбекю"><img src="assets/images/dish-2.svg" alt="Блэк Барбекю"></button>
+        <button data-index="2" data-description="Куриное филе в хрустящей панировке, спелые томаты, листья салата и нежный соус ранч." aria-pressed="false" title="Криспи Чикен"><img src="assets/images/dish-3.svg" alt="Криспи Чикен"></button>
+        <button data-index="3" data-description="Котлета с огня, острый чили, маринованный халапеньо и чеддер в поджаренной бриоши." aria-pressed="false" title="Чили Бургер"><img src="assets/images/dish-4.svg" alt="Чили Бургер"></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="block wrap reveal" id="menu" aria-labelledby="menu-title">
+    <!-- EDITABLE: Заголовок меню -->
+    <div class="center">
+      <div class="eyebrow">Любимое у гостей</div>
+      <h2 id="menu-title">Сигнатурное <span>меню</span></h2>
+      <p>Четыре бургера, за которыми к нам возвращаются.</p>
+    </div>
+    <div class="grid">
+      <!-- EDITABLE: Блюдо 1, фото, состав и цена в рублях -->
+      <article class="card" data-id="0" data-keywords="двойной чизбургер бургер с говядиной говядина сыр">
+        <div class="food"><img src="assets/images/dish-1.svg" alt="Дабл Чиз"></div>
+        <h3>Дабл Чиз</h3>
+        <p>Две котлеты, чеддер и огурчики</p>
+        <div class="price"><strong>490 ₽</strong><button class="round" data-add="0" aria-label="Добавить в корзину, Дабл Чиз"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+      </article>
+      <!-- EDITABLE: Блюдо 2, фото, состав и цена в рублях -->
+      <article class="card" data-id="1" data-keywords="чёрный бургер с беконом сыр чеддер">
+        <div class="food"><img src="assets/images/dish-2.svg" alt="Блэк Барбекю"></div>
+        <h3>Блэк Барбекю</h3>
+        <p>Говядина, бекон и соус барбекю</p>
+        <div class="price"><strong>530 ₽</strong><button class="round" data-add="1" aria-label="Добавить в корзину, Блэк Барбекю"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+      </article>
+      <!-- EDITABLE: Блюдо 3, фото, состав и цена в рублях -->
+      <article class="card" data-id="2" data-keywords="бургер с курицей курица куриный хрустящий">
+        <div class="food"><img src="assets/images/dish-3.svg" alt="Криспи Чикен"></div>
+        <h3>Криспи Чикен</h3>
+        <p>Цыплёнок, томаты и соус ранч</p>
+        <div class="price"><strong>390 ₽</strong><button class="round" data-add="2" aria-label="Добавить в корзину, Криспи Чикен"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+      </article>
+      <!-- EDITABLE: Блюдо 4, фото, состав и цена в рублях -->
+      <article class="card" data-id="3" data-keywords="острый перец сыр чеддер">
+        <div class="food"><img src="assets/images/dish-4.svg" alt="Чили Бургер"></div>
+        <h3>Чили Бургер</h3>
+        <p>Говядина, чили и халапеньо</p>
+        <div class="price"><strong>450 ₽</strong><button class="round" data-add="3" aria-label="Добавить в корзину, Чили Бургер"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+      </article>
+      <!-- EDITABLE: Блюдо 5, фото, состав и цена в рублях -->
+      <article class="card" hidden data-id="4" data-keywords="картошка гарнир">
+        <div class="food"><img src="assets/images/fries.svg" alt="Картофель фри"></div>
+        <h3>Картофель фри</h3>
+        <p>С морской солью, 150 г</p>
+        <div class="price"><strong>170 ₽</strong><button class="round" data-add="4" aria-label="Добавить в корзину, Картофель фри"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+      </article>
+      <!-- EDITABLE: Блюдо 6, фото, состав и цена в рублях -->
+      <article class="card" hidden data-id="5" data-keywords="картошка гарнир">
+        <div class="food"><img src="assets/images/fries.svg" alt="Фри с соусом"></div>
+        <h3>Фри с соусом</h3>
+        <p>Картофель и сырный соус, 180 г</p>
+        <div class="price"><strong>220 ₽</strong><button class="round" data-add="5" aria-label="Добавить в корзину, Фри с соусом"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+      </article>
+    </div>
+    <!-- EDITABLE: Показать все позиции -->
+    <button class="btn outline" id="more" aria-expanded="false">Полное меню <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+  </section>
+
+  <section class="block wrap reveal" id="about" aria-labelledby="about-title">
+    <div>
+      <!-- EDITABLE: История и подпись -->
+      <div class="eyebrow">О нас</div>
+      <h2 id="about-title">Вкус в <span>каждом слое</span></h2>
+      <p>Начинали с одного гриля и маленькой стойки на шесть мест. С тех пор кухня выросла, а бургеры собираем по-прежнему вручную. Подрумяниваем булочку, жарим мясо после заказа и добавляем соус по собственному рецепту.</p>
+      <div class="signature">[BRAND NAME]</div>
+      <!-- EDITABLE: Показатели -->
+      <div class="stats">
+        <div><b>12</b>+<small>лет на гриле</small></div>
+        <div><b>50</b>+<small>блюд в меню</small></div>
+        <div><b>10</b> тыс.+<small>гостей</small></div>
+      </div>
+    </div>
+    <!-- EDITABLE: Фото кухни, гриля и зала -->
+    <div class="photos">
+      <img src="assets/images/chef.svg" alt="Шеф собирает бургер на кухне">
+      <img src="assets/images/grill.svg" alt="Говяжьи котлеты на гриле">
+      <img src="assets/images/interior.svg" alt="Зал бургерной вечером">
+    </div>
+  </section>
+
+  <section class="block wrap reveal" id="reviews" aria-labelledby="reviews-title" aria-roledescription="Карусель">
+    <!-- EDITABLE: Заголовок и рейтинг -->
+    <div class="review-head">
+      <div><div class="eyebrow">Отзывы</div><h2 id="reviews-title">Гости <span>довольны</span></h2></div>
+      <div class="rating"><span class="stars" aria-label="5 звёзд">★★★★★</span> <strong>4,9</strong><br>из 2 500+ отзывов</div>
+    </div>
+    <div class="carousel" tabindex="0" aria-label="Отзывы гостей, листайте стрелками">
+      <button class="plain" id="prev" aria-label="Предыдущий отзыв"><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg></button>
+      <div id="slides">
+        <!-- EDITABLE: Отзыв 1 и аватар -->
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">А</span><span class="stars" aria-label="5 звёзд">★★★★★</span></div>
+          <blockquote>«Всегда беру «Дабл Чиз». Сыр плавится прямо на котлете, а булочка держит весь сок до последнего укуса.»</blockquote>
+          <strong>Анна</strong><small>Постоянная гостья</small>
+        </article>
+        <!-- EDITABLE: Отзыв 2 и аватар -->
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">М</span><span class="stars" aria-label="5 звёзд">★★★★★</span></div>
+          <blockquote>«В чили-бургере отлично чувствуется перец, но вкус мяса он не перебивает. И картошка приехала ещё горячей!»</blockquote>
+          <strong>Михаил</strong><small>Любитель острого</small>
+        </article>
+        <!-- EDITABLE: Отзыв 3 и аватар -->
+        <article class="review">
+          <div class="who"><span class="avatar" aria-hidden="true">С</span><span class="stars" aria-label="5 звёзд">★★★★★</span></div>
+          <blockquote>«Заглянули после кино. Через десять минут уже делили картошку и спорили, чей бургер вкуснее. Мой голос за курицу.»</blockquote>
+          <strong>София</strong><small>Фуд-блогер</small>
+        </article>
+      </div>
+      <button class="plain" id="next" aria-label="Следующий отзыв"><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></button>
+      <!-- EDITABLE: Управление отзывами -->
+      <div id="dots"><button aria-label="Отзыв 1"></button><button aria-label="Отзыв 2"></button><button aria-label="Отзыв 3"></button><button id="pause" aria-label="Приостановить прокрутку">Ⅱ</button></div>
+    </div>
+  </section>
+</main>
+
+<footer class="reveal" id="contact">
+  <!-- EDITABLE: Баннер заказа -->
+  <div class="banner">
+    <div class="wrap"><h2>Голодны? Закажите сейчас</h2><a href="#menu" class="btn"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg> Заказать</a></div>
+  </div>
+  <div class="wrap">
+    <div class="columns">
+      <div>
+        <!-- EDITABLE: Логотип и название -->
+<a class="brand" href="#home"><span class="seal"><svg class="icon" aria-hidden="true"><use href="#i-burger"/></svg></span>[BRAND NAME]</a>
+        <!-- EDITABLE: Описание и ссылки для публикации в соцсетях -->
+        <p>Горячие бургеры с гриля и хрустящий картофель каждый день.</p>
+        <div class="social">
+          <a href="https://vk.com/share.php" aria-label="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-vk"/></svg></a>
+          <a href="https://t.me/share/url" aria-label="Поделиться в Телеграме" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></a>
+        </div>
+      </div>
+      <div><h3>Разделы</h3><nav aria-label="Разделы в подвале"><!-- EDITABLE: Навигация -->
+<a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#contact">Контакты</a><a href="#reviews">Отзывы</a></nav></div>
+      <!-- EDITABLE: Адрес, телефон и часы работы -->
+      <div class="contacts">
+        <h3>Контакты</h3>
+        <p><svg class="icon" aria-hidden="true"><use href="#i-location"/></svg> Москва, ул. Примерная, 12</p>
+        <a id="phone" href="tel:+70000000000"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> +7 (000) 000-00-00</a>
+        <p><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Ежедневно с 10:00 до 23:00</p>
+      </div>
+      <!-- EDITABLE: Рассылка -->
+      <form id="newsletter">
+        <h3>Новости и акции</h3>
+        <p>Узнавайте о сезонном меню и скидках.</p>
+        <div class="subscribe"><input type="email" placeholder="Ваша почта" aria-label="Электронная почта" required><button>Подписаться</button></div>
+        <small role="status"></small>
+      </form>
+    </div>
+    <!-- EDITABLE: Нижняя строка и ссылки -->
+    <div class="legal">
+      <span>© <time>2026</time> [BRAND NAME]</span>
+      <button data-info="privacy">Политика конфиденциальности</button>
+      <button data-info="terms">Условия</button>
+    </div>
+  </div>
+</footer>
+
+<dialog id="navigation" aria-label="Навигация">
+  <button class="plain" id="close-nav" aria-label="Закрыть навигацию"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <nav><!-- EDITABLE: Навигация -->
+<a href="#home">Главная</a><a href="#menu">Меню</a><a href="#about">О нас</a><a href="#contact">Контакты</a></nav>
+</dialog>
+<dialog id="panel" aria-labelledby="panel-title">
+  <button class="plain" id="close-panel" aria-label="Закрыть окно"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <h2 id="panel-title"></h2>
+  <div id="content"></div>
+</dialog>
+<!-- EDITABLE: Информация для посетителей -->
+<template id="privacy"><p>Корзина и имя хранятся только в этом браузере. Очистить их можно в настройках сайта в браузере. Данные из формы подписки никуда не отправляются.</p></template>
+<template id="terms"><p>Это демонстрационная версия. Меню, цены, отзывы и контакты приведены для примера. Оплата и отправка заказов недоступны.</p>
+  <!-- EDITABLE: Сохраните авторство при использовании модели -->
+  <p>Модель «<a href="https://sketchfab.com/3d-models/hamburger-b4cc15417d58445ebb698229d6161e61">HAMBURGER</a>» от gelmi.com.br, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Материалы адаптированы для просмотра в браузере.</p>
+</template>
+<div role="status" id="notice"></div>
+</body>
+</html>
