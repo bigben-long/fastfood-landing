@@ -27,7 +27,7 @@
 Выполните после создания пустого репозитория под указанным логином.
 
 ```powershell
-git remote add origin https://github.com/BurgerFustFood/fastfood-landing.git
+git remote add origin https://github.com/bigben-long/fastfood-landing.git
 git push -u origin main
 ```
 
